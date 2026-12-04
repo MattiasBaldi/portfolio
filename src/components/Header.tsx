@@ -119,7 +119,7 @@ function Links() {
       </div>
 
       <div className="font-medium flex flex-col gap-3">
-        <TextLink url="tel:+4552178960" label="+45 45 521789" />
+        <TextLink url="tel:+4552178960" label="+45 52178960" />
         <TextLink url="mailto:mattiasbaldi@gmail.com" label="mattiasbaldi@gmail.com" />
       </div>
     </div>
